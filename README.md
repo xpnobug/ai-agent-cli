@@ -1,3 +1,5 @@
+
+
 # AI Agent CLI
 
 一个功能完整的 AI 编程助手命令行工具，支持多个 LLM 提供商（Anthropic Claude、OpenAI、Google Gemini），基于 TypeScript + React Ink 构建。
@@ -484,7 +486,7 @@ pnpm run lint:fix       # 自动修复代码风格
 |------|------|
 | 语言 | TypeScript 5.3+ |
 | 运行时 | Node.js 18+ |
-| UI 框架 | React 18 + Ink 4.4 |
+| UI 框架 | React 19 + Ink 4.4 |
 | AI SDK | @anthropic-ai/sdk、openai、@google/generative-ai |
 | 构建 | tsc（ES Modules） |
 | 测试 | Vitest |
